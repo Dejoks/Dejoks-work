@@ -1,0 +1,66 @@
+* {
+    padding: 0 0;
+    margin: 0 0;
+    box-sizing: border-box;
+      font-family: "Open Sans", sans-serif;
+
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px ;
+    background-color:#fff;
+
+}
+.logo img {
+    width: 30px;
+    color: black;
+    
+}
+.logo {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    padding-left: 20px;
+}
+.txt {
+    padding-bottom: 10px;
+}
+.menu {
+  display: flex;
+  gap: 40px;
+
+
+}
+
+
+
+.btn {
+    padding: 10px 10px;
+    border-radius: 20px ;
+    background-color: #144043;
+    color: white;
+    margin-right: 20px;
+
+}
+.myinfo {
+    font-size: 50px;
+     justify-content: center;
+    display: flex;
+    font-weight: 530;
+}
+.myinfo2 {
+       font-size: 50px;
+       display: flex;
+         justify-content: center;
+         font-weight: 530;
+}
+.info3 {
+    display: flex;
+    justify-content: center;
+    font-size: 13px;
+}
+.btn1 {
+    border-radius: 30px;
+    background-color:#144043 ;
+}
